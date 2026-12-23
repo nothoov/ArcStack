@@ -5,7 +5,7 @@
 <p align="center">A Windows archive manager built with Rust.</p>
 <p align="center"><a href="https://github.com/nothoov/ArcStack/releases/latest"><strong>Download the latest release</strong></a></p>
 
-![ArcStack browsing a ZIP with an image preview in dark mode](Desktop.png)
+![ArcStack browsing a RAR archive with an image preview in dark mode](Desktop.png)
 
 ## Install on Windows
 
@@ -15,17 +15,19 @@ ArcStack runs on Windows 10 and 11 x64. The desktop app requires the [Microsoft 
 
 ## Working with archives
 
-- Create ZIP, 7z, TAR, TAR.GZ, TAR.ZST, GZ and ZST archives. Choose ZIP or 7z for AES-256 encryption.
-- Open, preview, test and extract RAR archives directly in ArcStack. With [WinRAR](https://www.rarlab.com/download.htm) installed, you can also **create RAR files** with a 5% recovery record and **repair damaged RAR files**.
+- Create ZIP, 7z, RAR, TAR, TAR.GZ, TAR.ZST, GZ and ZST archives. ZIP, 7z and RAR support AES-256 password protection.
+- Create compressed RAR5 archives with a 5% recovery record. RAR creation, repair, browsing, testing and extraction are built into both editions. No separate WinRAR installation is required.
 - Select files in a folder or drop them onto the app to compress them. Use the archive filters to find files, folders and encrypted entries.
-- Preview text and images before extracting. Pause, resume or cancel a long job, or keep working while it runs in the background.
+- Preview text and images before extracting. Keep working while jobs run in the background.
 - Choose light, dark or soft gray appearance and adjust list density in Settings.
 
 **Ctrl+O** opens an archive. **Ctrl+L** edits the location. **Ctrl+F** searches. **Alt+A** creates an archive, **Alt+X** opens extraction options and **Alt+T** tests integrity.
 
 ## Repair a RAR file
 
-Press **Alt+R**, choose a damaged RAR and select an output folder. You can start repair even if the archive won’t open. ArcStack uses WinRAR’s Rar.exe to save a separate copy and checks the result. The original stays untouched. Recovery depends on the damage and the available recovery data. Check the recovered files before discarding any backups.
+Press **Alt+R**, choose a damaged RAR and select an output folder. You can start repair even when the archive won’t open. ArcStack verifies the recovered copy and keeps the original unchanged. Protected archives require the original password and usable recovery data.
+
+For unencrypted archives without enough recovery data, ArcStack can rebuild a copy from verified files. Check for missing files before discarding backups. Repair supports single-volume archives. RAR creation and extraction support up to 4 GiB per file, and rebuilding without recovery data supports up to 512 MiB per file.
 
 ## Updates
 
