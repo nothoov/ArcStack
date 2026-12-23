@@ -28,6 +28,3 @@ ArcStack runs on Windows 10 and 11 x64. The desktop app requires the [Microsoft 
 ArcStack checks the latest stable release here. You can turn off startup checks in **Settings → About & updates**. Setup runs only after confirmation and verification of the download against GitHub’s release metadata.
 
 This repository hosts Windows downloads and release information. GitHub’s automatic source archives contain only this page and its images. Choose the labeled setup executable or Windows x64 ZIP to get the app.
-
-ArcStack is an independent adaptation of [RustyRAR by Sujalx7](https://github.com/Sujalx77/Rustyrar). The original MIT license and dependency notices are included in the distribution.
-
