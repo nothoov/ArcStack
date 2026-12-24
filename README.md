@@ -15,19 +15,20 @@ ArcStack runs on Windows 10 and 11 x64. The desktop app requires the [Microsoft 
 
 ## Working with archives
 
-- Create ZIP, 7z, RAR, TAR, TAR.GZ, TAR.ZST, GZ and ZST archives. ZIP, 7z and RAR support AES-256 password protection.
-- Create compressed RAR5 archives with a 5% recovery record. RAR creation, repair, browsing, testing and extraction are built into both editions. No separate WinRAR installation is required.
-- Select files in a folder or drop them onto the app to compress them. Use the archive filters to find files, folders and encrypted entries.
-- Preview text and images before extracting. Keep working while jobs run in the background.
-- Choose light, dark or soft gray appearance and adjust list density in Settings.
+- Press **Ctrl+N** to create an archive. Choose **ArcStack (.arc)**, ZIP, 7z, RAR or one of the TAR and single-file compression formats.
+- To protect an .arc archive, turn on encryption and enter your password twice. This protects contents, file names, folders and the archive comment. Save your password in a safe place. It cannot be reset.
+- Use **ARC options** for solid compression. Enter a split size to create numbered parts and optionally save a recovery file. Share .arc files with people running ArcStack 0.7.0 or later. You can also save a single archive as a self-extracting Windows copy.
+- Create RAR5 archives with optional encrypted names, solid compression, split volumes and recovery data. Both editions create, browse, test, extract and repair RAR files without a separate WinRAR installation.
+- Open a single ARC, ZIP, 7z or RAR archive to add, rename or remove entries. ArcStack keeps an original backup when you edit.
+- Press **Space** to preview a file, **Ctrl+F** to filter names or **Ctrl+Shift+F** to search file contents. Select several archives to extract or test them together.
 
-**Ctrl+O** opens an archive. **Ctrl+L** edits the location. **Ctrl+F** searches. **Alt+A** creates an archive, **Alt+X** opens extraction options and **Alt+T** tests integrity.
+**Ctrl+O** opens an archive. **Ctrl+L** edits the location. **Alt+X** opens extraction options and **Alt+T** tests integrity.
 
-## Repair a RAR file
+## Repair an archive
 
-Press **Alt+R**, choose a damaged RAR and select an output folder. You can start repair even when the archive won’t open. ArcStack verifies the recovered copy and keeps the original unchanged. Protected archives require the original password and usable recovery data.
+Press **Alt+R**, choose the damaged file and select an output folder. ArcStack can repair an ARC or RAR archive even when it will not open, provided enough recovery data survives. Protected archives require the original password. ArcStack verifies the recovered copy and keeps the original files.
 
-For unencrypted archives without enough recovery data, ArcStack can rebuild a copy from verified files. Check for missing files before discarding backups. Repair supports single-volume archives. RAR creation and extraction support up to 4 GiB per file, and rebuilding without recovery data supports up to 512 MiB per file.
+For a split set, select a surviving part. Keep the matching **.arv** file beside the ARC parts to restore one missing or damaged part. Keep matching **.rev** files beside split RAR archives. If recovery data is unavailable, ArcStack can also salvage intact files from certain unencrypted ZIP and RAR archives. Check for missing files before discarding backups.
 
 ## Updates
 
