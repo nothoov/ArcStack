@@ -17,9 +17,10 @@ ArcStack runs on Windows 10 and 11 x64. The desktop app requires the [Microsoft 
 
 - Press **Ctrl+N** to create an archive. Choose **ArcStack (.arc)**, ZIP, 7z, RAR or one of the TAR and single-file compression formats.
 - To protect an .arc archive, turn on encryption and enter your password twice. This protects contents, file names, folders and the archive comment. Save your password in a safe place. It cannot be reset.
-- Use **ARC options** for solid compression. Enter a split size to create numbered parts and optionally save a recovery file. Share .arc files with people running ArcStack 0.7.0 or later. You can also save a single archive as a self-extracting Windows copy.
+- Use **ARC options** for solid compression, adaptive filters, Windows metadata and recovery settings. Default .arc files work with 0.7.0. Use ArcStack 0.10.0 for all options. You can also create a self-extracting Windows copy.
 - Create RAR5 archives with optional encrypted names, solid compression, split volumes and recovery data. Both editions create, browse, test, extract and repair RAR files without a separate WinRAR installation.
-- Open a single ARC, ZIP, 7z or RAR archive to add, rename or remove entries. ArcStack keeps an original backup when you edit.
+- Open a single ARC, ZIP, 7z or RAR archive to add, rename or remove entries. ArcStack keeps an original backup when you edit. ARC and RAR also support keeping previous versions inside the archive.
+- Press **Alt+B** for full or differential backups. Press **Alt+I** in an archive to export a report or verify checksums.
 - Press **Space** to preview a file, **Ctrl+F** to filter names or **Ctrl+Shift+F** to search file contents. Select several archives to extract or test them together.
 
 **Ctrl+O** opens an archive. **Ctrl+L** edits the location. **Alt+X** opens extraction options and **Alt+T** tests integrity.
@@ -28,7 +29,7 @@ ArcStack runs on Windows 10 and 11 x64. The desktop app requires the [Microsoft 
 
 Press **Alt+R**, choose the damaged file and select an output folder. ArcStack can repair an ARC or RAR archive even when it will not open, provided enough recovery data survives. Protected archives require the original password. ArcStack verifies the recovered copy and keeps the original files.
 
-For a split set, select a surviving part. Keep the matching **.arv** file beside the ARC parts to restore one missing or damaged part. Keep matching **.rev** files beside split RAR archives. If recovery data is unavailable, ArcStack can also salvage intact files from certain unencrypted ZIP and RAR archives. Check for missing files before discarding backups.
+For a split set, select a surviving part. Keep the matching **.arv** files beside ARC parts. Each recovery volume can restore one missing or damaged part when enough data survives. Keep matching **.rev** files beside split RAR archives. If recovery data is unavailable, ArcStack can also salvage intact files from supported ZIP and RAR archives. Protected archives require the password. Check for missing files before discarding backups.
 
 ## Updates
 
